@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Formulario de Suscripción</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:cursive;
+    overflow:hidden;
+}
+
+/* VIDEO DE FONDO */
+video{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    z-index:-1;
+}
+
+/* CAPA OSCURA */
+.overlay{
+    position:fixed;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,50,0.5);
+}
+
+/* CONTENEDOR */
+.container{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+/* FORMULARIO */
+form{
+    background:rgba(255,255,255,0.12);
+    backdrop-filter:blur(8px);
+    padding:30px;
+    width:340px;
+    border-radius:20px;
+    border:2px solid #87CEFA;
+    box-shadow:0 0 20px #001f5c;
+}
+
+h2{
+    text-align:center;
+    margin-bottom:20px;
+    color:#87CEFA;
+    font-style:italic;
+    text-shadow:0 0 10px #001f5c;
+}
+
+label{
+    color:#87CEFA;
+    font-style:italic;
+    font-size:18px;
+}
+
+input[type="text"],
+input[type="email"]{
+    width:100%;
+    padding:12px;
+    margin-top:8px;
+    margin-bottom:15px;
+    border:none;
+    border-radius:10px;
+    outline:none;
+    background:rgba(255,255,255,0.85);
+    color:#001f5c;
+    font-style:italic;
+    font-size:15px;
+}
+
+/* CHECKBOX */
+.check{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    margin-bottom:20px;
+    color:#87CEFA;
+    font-style:italic;
+}
+
+.check input{
+    width:18px;
+    height:18px;
+}
+
+/* BOTÓN */
+button{
+    width:100%;
+    padding:12px;
+    border:none;
+    border-radius:10px;
+    background:linear-gradient(45deg,#87CEFA,#001f5c);
+    color:white;
+    font-size:18px;
+    font-style:italic;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    transform:scale(1.05);
+    box-shadow:0 0 15px #87CEFA;
+}
+</style>
+</head>
+
+<body>
+
+<!-- VIDEO DE FONDO -->
+<video autoplay muted loop>
+    <source src="https://cdn.pixabay.com/video/2022/10/17/135181-761538728_large.mp4" type="video/mp4">
+</video>
+
+<div class="overlay"></div>
+
+<div class="container">
+    <form>
+
+        <h2>Suscripción</h2>
+
+        <label>Nombre</label>
+        <input type="text" required>
+
+        <label>Correo Electrónico</label>
+        <input type="email" placeholder="ejemplo@gmail.com" required>
+
+        <div class="check">
+            <input type="checkbox" required>
+            <span>Acepto términos y condiciones</span>
+        </div>
+
+        <button type="submit">Suscribirse</button>
+
+    </form>
+</div>
+
+</body>
+  </html>
